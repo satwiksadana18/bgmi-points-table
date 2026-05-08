@@ -1,0 +1,1 @@
+# bgmi-points-table
